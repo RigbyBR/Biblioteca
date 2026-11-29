@@ -1,4 +1,7 @@
 <Solution>
   <Project Path="Biblioteca/Biblioteca.csproj" />
+  <Project Path="BibliotecaApp/BibliotecaApp.csproj" Id="6c47d5dd-7963-4124-a1ec-288f08aadc20" />
+  <Project Path="BibliotecaRepository/BibliotecaRepository.csproj" Id="4889b00e-1adb-4998-b439-1739ecb36f85" />
+  <Project Path="BibliotecaService/BibliotecaService.csproj" Id="2c63d2d1-8b78-4fb8-b39f-f0dde29b592e" />
   <Project Path="BibliotecaTest/BibliotecaTest.csproj" Id="2a5e07c7-4dc4-4fe1-855f-81a0e86785e5" />
 </Solution>
