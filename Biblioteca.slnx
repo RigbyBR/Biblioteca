@@ -1,4 +1,5 @@
 <Solution>
+  <Folder Name="/Itens de Solução/" />
   <Project Path="Biblioteca/Biblioteca.csproj" />
   <Project Path="BibliotecaApp/BibliotecaApp.csproj" Id="6c47d5dd-7963-4124-a1ec-288f08aadc20" />
   <Project Path="BibliotecaRepository/BibliotecaRepository.csproj" Id="4889b00e-1adb-4998-b439-1739ecb36f85" />

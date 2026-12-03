@@ -6,12 +6,19 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+	<ApplicationIcon>livraria.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
     <ProjectReference Include="..\BibliotecaRepository\BibliotecaRepository.csproj" />
     <ProjectReference Include="..\BibliotecaService\BibliotecaService.csproj" />
     <ProjectReference Include="..\Biblioteca\Biblioteca.csproj" />
+ </ItemGroup>
+	
+<ItemGroup>
+    <None Update="livraria.ico">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
   </ItemGroup>
 
 </Project>

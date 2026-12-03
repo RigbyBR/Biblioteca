@@ -1,4 +1,5 @@
-﻿namespace BibliotecaApp.Base
+﻿using BibliotecaApp.Infra;
+namespace BibliotecaApp.Base
 {
     // Tela-modelo: tem as duas abas (Cadastro e Consulta) e os botões.
     // Cada cadastro "herda" dela e só escreve o que é específico.
@@ -24,6 +25,9 @@
             AutoScaleMode = AutoScaleMode.Dpi;
             ClientSize = new Size(900, 560);
             StartPosition = FormStartPosition.CenterParent;
+            BackColor = Tema.Pergaminho;
+            ForeColor = Tema.Texto;
+            Tema.AplicaIcone(this);
 
             // ---------- Aba Consulta: tabela + botões ----------
             dataGridViewConsulta.Dock = DockStyle.Fill;
@@ -34,6 +38,7 @@
             dataGridViewConsulta.RowHeadersVisible = false;
             dataGridViewConsulta.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             dataGridViewConsulta.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            Tema.EstilizaGrade(dataGridViewConsulta);
             dataGridViewConsulta.CellDoubleClick += (s, e) =>
             {
                 if (e.RowIndex >= 0)
@@ -71,6 +76,9 @@
 
             tabPageCadastro.Controls.Add(painelCampos);
             tabPageCadastro.Controls.Add(painelBotoesCadastro);
+
+            Tema.EstilizaAba(tabPageCadastro);
+            Tema.EstilizaAba(tabPageConsulta);
 
             // ---------- As duas abas ----------
             tabControlCadastro.Dock = DockStyle.Fill;
@@ -237,6 +245,7 @@
                 Margin = new Padding(5)
             };
             botao.Click += aoClicar;
+            Tema.EstilizaBotao(botao);
             return botao;
         }
 
