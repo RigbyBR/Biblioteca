@@ -24,7 +24,7 @@
                 formulario.Icon = new Icon(caminho);
         }
 
-        // ---------- Estilo dos controles ----------
+        // --------- Estilo dos controles ---------
         public static void EstilizaBotao(Button botao)
         {
             botao.FlatStyle = FlatStyle.Flat;
