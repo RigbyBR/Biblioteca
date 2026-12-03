@@ -4,7 +4,7 @@
     // Para mudar a aparência do programa inteiro, basta mexer neste arquivo.
     public static class Tema
     {
-        // ---------- Paleta de cores ----------
+        // --------- Paleta de cores ---------
         public static readonly Color Madeira = ColorTranslator.FromHtml("#4E342E");        // marrom de estante
         public static readonly Color MadeiraEscura = ColorTranslator.FromHtml("#3E2723");
         public static readonly Color FundoMesa = ColorTranslator.FromHtml("#6D4C3D");      // fundo da janela principal

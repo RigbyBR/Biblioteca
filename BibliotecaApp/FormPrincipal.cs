@@ -35,7 +35,7 @@ namespace BibliotecaApp
             Tema.EstilizaAreaDeTrabalho(this);
         }
 
-        // Pede ao ConfigureDI para criar a tela escolhida e abre dentro desta janela.
+        // Pede ao ConfigureDI para criar a tela escolhida e abre dentro desta janela
         private void ExibeFormulario<TFormulario>() where TFormulario : Form
         {
             // Se a tela já está aberta, só traz ela para a frente.

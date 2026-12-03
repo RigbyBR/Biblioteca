@@ -29,7 +29,7 @@ namespace BibliotecaApp.Base
             ForeColor = Tema.Texto;
             Tema.AplicaIcone(this);
 
-            // ---------- Aba Consulta: tabela + botões ----------
+            // --------- Aba Consulta: tabela + botões ---------
             dataGridViewConsulta.Dock = DockStyle.Fill;
             dataGridViewConsulta.ReadOnly = true;
             dataGridViewConsulta.AllowUserToAddRows = false;
